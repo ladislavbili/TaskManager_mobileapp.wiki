@@ -11,9 +11,9 @@ Prejsť celý tutorial: https://facebook.github.io/react-native/docs/getting-sta
 
 _**Nezabudnite nastaviť v Start - Computer(Right Click) - Properties - Advanced system settings - Environment Variables - System Variables nasledovné hodnoty:**_
 
-**ANDROID_HOME** = Cesta k Android JDK, najčastejšie C:\Users\[Meno používateľa]\AppData\Local\Android\sdk
+**ANDROID_HOME** = Cesta k Android JDK, najčastejšie `C:\Users\[Meno používateľa]\AppData\Local\Android\sdk`
 
-**JAVA_HOME** = Cesta k Java JDK, najčastejšie C:\Program Files\Java\jdk[verzia JDK]\
+**JAVA_HOME** = Cesta k Java JDK, najčastejšie `C:\Program Files\Java\jdk[verzia JDK]\`
 
 Na aplikovanie týcho premenných je potrebné sa buď odhlásiť a prihlásiť z používateľa Windows, alebo reštartovať počítač!
 ### Spustenie:
@@ -21,14 +21,14 @@ Na aplikovanie týcho premenných je potrebné sa buď odhlásiť a prihlásiť 
 
 Spustite Android virtuálne zariadenie v Android Štúdiu.
 
-Na spustenie projektu je potrebné najprv zo zložky projektu (TaskManager_mobileapp) spustiť v konzole príkaz `react-native start`.
+Na spustenie projektu je potrebné najprv zo zložky projektu (`TaskManager_mobileapp`) spustiť v konzole príkaz `react-native start`.
 
-Po správe "Loading dependency graph, done." nechajte konzolu bežať a otvorte novú konzolu kam napíšte `react-native run-android`.
+Po správe `"Loading dependency graph, done."` nechajte konzolu bežať a otvorte novú konzolu kam napíšte `react-native run-android`.
 
 (Nepovinné) Ak chcete log z Android zariadenia napíšte do konzole `react-native log-android`.
 
 ### Debugging:
-Ak nastane chyba s node_modules skúste vymazať zložku node_modules a spustiť v konzole príkaz `npm install`
+Ak nastane chyba s `node_modules` skúste vymazať zložku node_modules a spustiť v konzole príkaz `npm install`
 
 Ak to nepomohlo a error správa je nezrozumiteľná, poslednou možnosťou je vytvoriť nový projekt. Nemažte pôvodnú zložku (môžete ju premenovať ale potom aplikácia v tejto určite nepôjde), keďže z nej bude potrebné presunúť komponenty.
 

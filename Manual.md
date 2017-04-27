@@ -1,7 +1,7 @@
 
 # Ako spustiť:
 ## Možnosť 1 (na mobile): 
-Používateľ priamo premiestni do svojho zariadenia app-debug.apk zo zložky android\app\build\outputs\apk (obsahuje poslednú zbuildovanú aplikáciu)
+Používateľ priamo premiestni do svojho zariadenia `app-debug.apk` zo zložky `android\app\build\outputs\apk` (obsahuje poslednú zbuildovanú aplikáciu)
 
 ## Možnosť 2 (virtuálne zariadenie):
 ### Inštalácia:

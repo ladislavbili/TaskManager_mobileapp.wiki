@@ -13,7 +13,7 @@ _**Nezabudnite nastaviť v Start - Computer(Right Click) - Properties - Advanced
 
 **ANDROID_HOME** = Cesta k Android JDK, najčastejšie C:\Users\[Meno používateľa]\AppData\Local\Android\sdk
 
-**JAVA_HOME ** = Cesta k Java JDK, najčastejšie C:\Program Files\Java\jdk[verzia JDK]\
+**JAVA_HOME** = Cesta k Java JDK, najčastejšie C:\Program Files\Java\jdk[verzia JDK]\
 
 Na aplikovanie týcho premenných je potrebné sa buď odhlásiť a prihlásiť z používateľa Windows, alebo reštartovať počítač!
 ### Spustenie:
@@ -35,33 +35,33 @@ Ak to nepomohlo a error správa je nezrozumiteľná, poslednou možnosťou je vy
 Na vytvorenie prázdnej aplikácie spustite príkaz `react-native init [meno aplikácie]` v našom prípade `react-native init TaskManager_mobileapp`.
 
 Následne nainštalujte všetky dependencies týmito príkazmi v TOMTO PORADÍ:
-*   `npm i react-native-elements --save`
-*   `npm i react-native-vector-icons --save`
-*   `react-native link react-native-vector-icons`
-*   `npm install react-native-star-rating --save`
-*   `npm install react-native-checkbox --save`
-*   `npm install native-base --save`
-*   `react-native link native-base`
-*   `npm install react-native-datepicker --save`
-*   `npm install`
+1.    `npm i react-native-elements --save`
+1.    `npm i react-native-vector-icons --save`
+1.    `react-native link react-native-vector-icons`
+1.    `npm install react-native-star-rating --save`
+1.    `npm install react-native-checkbox --save`
+1.    `npm install native-base --save`
+1.    `react-native link native-base`
+1.    `npm install react-native-datepicker --save`
+1.    `npm install`
 
 Potom skopírujte z pôvodnej zložky zložku `app`, `index.android.js` a `index.ios.js`. Aplikácia by mala byť znova spustiteľná pôvodnými príkazmi
 
 # Doplnok:
 
 ## Všetky príkazy:
-`react-native init`         //generuje prázdnu mobilnú aplikáciu
-`npm install`               //stiahne všetky node-modules dependecies
-`react-native start`        //spustí samotnú aplikáciu
-`react-native run-android`  //spustí automatické načítanie aplikácie na android zariadení
-`react-native log-android`  //v konzole zobrazí hlásenia zariadenia android
+* `react-native init`         //generuje prázdnu mobilnú aplikáciu
+* `npm install`               //stiahne všetky node-modules dependecies
+* `react-native start`        //spustí samotnú aplikáciu
+* `react-native run-android`  //spustí automatické načítanie aplikácie na android zariadení
+* `react-native log-android`  //v konzole zobrazí hlásenia zariadenia android
 
 ### Dependencies/ príkazy na ich inštaláciu (defaultne už obsiahnuté):
-`npm i react-native-elements --save`
-`npm i react-native-vector-icons --save`
-`react-native link react-native-vector-icons`
-`npm install react-native-star-rating --save`
-`npm install react-native-checkbox --save`
-`npm install native-base --save`
-`react-native link native-base`
-`npm install react-native-datepicker --save`
+* `npm i react-native-elements --save`
+* `npm i react-native-vector-icons --save`
+* `react-native link react-native-vector-icons`
+* `npm install react-native-star-rating --save`
+* `npm install react-native-checkbox --save`
+* `npm install native-base --save`
+* `react-native link native-base`
+* `npm install react-native-datepicker --save`
